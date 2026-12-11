@@ -15,3 +15,35 @@
   <!-- my css-->
   <link rel="stylesheet" href="css/style.css">
 </head>
+
+<body>
+
+  <!-- navigation bar, same on every page -->
+  <nav class="navbar navbar-expand-lg" data-bs-theme="dark">
+    <div class="container">
+      <button class="navbar-toggler ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav w-100 justify-content-between">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="aboutme.html">About Me</a></li>
+          <!-- active = underlined, because this is the page I'm on -->
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="compositions.html">Compositions</a></li>
+          <li class="nav-item"><a class="nav-link" href="compositiondetails.html">Composition Details</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- page title with the line above it -->
+    <header>
+      <hr class="title-line">
+      <h1 class="page-title">Graphic Compositions</h1>
+    </header>
+
+    <!-- 3 images, one per column -->
+    <section class="container mt-5">
+      <div class="row g-4">
