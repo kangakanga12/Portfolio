@@ -1,19 +1,12 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Composition Details</title>
 
-  <!-- bootstrap -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
-
-  <!-- google fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Gilda+Display&family=Jost:wght@300;400&display=swap" rel="stylesheet">
-
-  <!-- my css (last) -->
   <link rel="stylesheet" href="css/style.css">
 </head>
 
@@ -22,60 +15,60 @@
   <!-- nav -->
   <nav class="navbar navbar-expand-lg" data-bs-theme="dark">
     <div class="container">
-      <button class="navbar-toggler ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
       </button>
       <div class="collapse navbar-collapse" id="mainNav">
         <ul class="navbar-nav w-100 justify-content-between">
           <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
           <li class="nav-item"><a class="nav-link" href="aboutme.html">About Me</a></li>
-          <li class="nav-item"><a class="nav-link" href="compositions.html">Compositions</a></li>
+        <li class="nav-item"><a class="nav-link" href="compositions.html">Compositions</a></li>
           <li class="nav-item"><a class="nav-link active" aria-current="page" href="compositiondetails.html">Composition Details</a></li>
         </ul>
       </div>
     </div>
-  </nav>
+</nav>
 
   <main>
 
     <hr class="title-line">
 
-    <section class="container mt-4">
+<div class="container">
 
       <!-- contrast -->
-      <div class="row detail-row g-3">
-        <div class="col-12 col-md-4 col-lg-3">
-          <img src="images/contrast.png" class="comp-img" alt="Contrast composition">
+      <div class="row detail-row">
+        <div class="col-md-4">
+          <img src="images/contrast.png" class="comp-img" alt="contrast">
         </div>
-        <div class="col-12 col-md-8 col-lg-9">
+        <div class="col-md-8">
           <h2 class="detail-title">Contrast</h2>
           <p class="detail-text">This piece, crafted in javascript using p5, was inspired by the works of the late Franz Kline, an American painter that was famously associated with the abstract expressionist movement throughout the mid 20th century. Kline was largely known for using extremely bold, unconventional, stark tonal contrasts which I made use of here. This composition was my third creation for first university creative coding based project, in which I was assigned the task of researching artists and designers, then using my findings to take inspiration and come up with my own p5.js sketches. The sketches had to be based on three design principles of our own choosing out of contrast, randomisation, repetition, radial balance, alignment, movement, rhythm, and pattern. I primarily used “if” and “switch” statements to allow this idea to come to life, as the shapes alternate positions with every screen click, and am overall pleased with the final result.</p>
         </div>
-      </div>
+    </div>
 
-      <!-- random flowers -->
-      <div class="row detail-row g-3">
-        <div class="col-12 col-md-4 col-lg-3">
-          <img src="images/randomflow.png" class="comp-img" alt="Random flowers composition">
+    <!-- rdm flowers -->
+      <div class="row detail-row">
+        <div class="col-md-4">
+          <img src="images/randomflow.png" class="comp-img" alt="random flowers">
         </div>
-        <div class="col-12 col-md-8 col-lg-9">
+        <div class="col-md-8">
           <h2 class="detail-title">Random Flowers</h2>
           <p class="detail-text">For my “Random” creative coding art piece, I took loose inspiration from Henri Matisse, one of the most influential artists of the 1900s. He was noted as to have often drawn ideas from bright mediterranean light, and everyday subjects like models, interior, and nature. The randomised element in this compositions comes from the use of “let petalColour” variables, and the “random(255),” function, which changes the colour of the petals every time the screen is refreshed. By having the R, G, and B set between “0-255” within the random function, the colour is picked from 0 through to 255, independently for the R, G, and B values. Furthermore, I also used “map” statements to convert a number from one range into a proportional number in another range, as “lerpColour” needs a blend amount from 0-1. by mapping “y” to “n, I gave each row of pixels a different blend. creating the desired static background gradient effect.</p>
         </div>
       </div>
 
       <!-- repetition -->
-      <div class="row detail-row g-3">
-        <div class="col-12 col-md-4 col-lg-3">
-          <img src="images/repetition.png" class="comp-img" alt="Repetition composition">
+      <div class="row detail-row">
+    <div class="col-md-4">
+          <img src="images/repetition.png" class="comp-img" alt="repetition">
         </div>
-        <div class="col-12 col-md-8 col-lg-9">
+        <div class="col-md-8">
           <h2 class="detail-title">Repetition</h2>
           <p class="detail-text">Throughout the design process of my “Repetition” coding art, I attempted to stay true to the general art style of Vera Molnar. She was a Hungarian artist based in Paris, and is largely considered a pioneer of computer/generative art. She was heavily inspired by geometry, mathematics, and “order within disorder”, often using simple geometric shapes, mathematical structures and systematic rules. To emulate these design principles in p5, I used “for” nested loops. I made separate loops for the columns, rows, and squares within cells. The first two loops move across the canvas, stopping at the centre of each of the 36 cells in the 6x6 grid. With every stop, the “i” loop runs 4 times to draw 4 squares, with each one being slightly smaller than the last. Moreover, each square gets assigned a random colour and nudged a little bit, giving the final sketch an offset hand drawn feel.</p>
         </div>
-      </div>
+</div>
 
-    </section>
+    </div>
 
   </main>
 
